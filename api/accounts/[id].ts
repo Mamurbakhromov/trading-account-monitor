@@ -38,56 +38,15 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   const user = auth.user;
+  const { id } = req.query;
 
   try {
-    if (req.method === "GET") {
-      const { data: rows, error } = await supabase
-        .from("accounts")
-        .select("*")
-        .eq("user_id", user.id)
-        .order("updated_at", { ascending: false });
-
-      if (error) {
-        return res.status(500).json({ error: "Failed to get accounts" });
-      }
-
-      return res.json((rows || []).map(accountToJson));
-    }
-
-    if (req.method === "POST") {
-      const adminCheck = requireAdmin(user);
-      if (adminCheck.error) {
-        return res.status(adminCheck.status).json({ error: adminCheck.error });
-      }
-
-      const now = new Date().toISOString();
-      const accountData = {
-        ...req.body,
-        user_id: user.id,
-        created_at: now,
-        updated_at: now,
-      };
-
-      const { data: row, error } = await supabase
-        .from("accounts")
-        .insert(accountData)
-        .select()
-        .single();
-
-      if (error || !row) {
-        return res.status(500).json({ error: "Failed to create account" });
-      }
-
-      return res.status(201).json(accountToJson(row));
-    }
-
     if (req.method === "PUT") {
       const adminCheck = requireAdmin(user);
       if (adminCheck.error) {
         return res.status(adminCheck.status).json({ error: adminCheck.error });
       }
 
-      const { id } = req.query;
       const now = new Date().toISOString();
       const accountData = {
         ...req.body,
@@ -115,8 +74,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         return res.status(adminCheck.status).json({ error: adminCheck.error });
       }
 
-      const { id } = req.query;
-
       const { error } = await supabase
         .from("accounts")
         .delete()
@@ -132,7 +89,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
     return res.status(405).json({ error: "Method not allowed" });
   } catch (error) {
-    console.error("Accounts error:", error);
+    console.error("Account error:", error);
     return res.status(500).json({ error: "Failed to process request" });
   }
 }
