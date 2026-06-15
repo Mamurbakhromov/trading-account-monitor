@@ -1,0 +1,19 @@
+- generic [ref=e4]:
+  - heading "Trading Account Monitor" [level=1] [ref=e5]
+  - paragraph [ref=e6]: Sign in to your account
+  - generic [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]: Email
+      - textbox "Email" [ref=e10]:
+        - /placeholder: you@example.com
+        - text: demo@example.com
+    - generic [ref=e11]:
+      - generic [ref=e12]: Password
+      - textbox "Password" [ref=e13]:
+        - /placeholder: Min 6 characters
+        - text: password123
+    - paragraph [ref=e17]: Invalid email or password
+    - button "Sign In" [ref=e14] [cursor=pointer]
+  - paragraph [ref=e15]:
+    - text: No account?
+    - button "Create one" [ref=e16] [cursor=pointer]

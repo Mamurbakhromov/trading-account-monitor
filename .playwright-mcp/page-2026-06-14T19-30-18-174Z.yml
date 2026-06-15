@@ -1,0 +1,184 @@
+- generic [ref=e3]:
+  - navigation "Primary navigation" [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e10]:
+        - button "Dashboard" [ref=e11] [cursor=pointer]
+        - button "Admin" [ref=e12] [cursor=pointer]
+      - generic "Account tools" [ref=e13]:
+        - button "Switch to light mode" [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: light_mode
+        - generic "test@example.com" [ref=e16]:
+          - generic [ref=e17]: Test User
+          - generic [ref=e18]: admin
+        - button "Logout" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: logout
+  - main [ref=e21]:
+    - region "Portfolio Summary" [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - heading "Portfolio Summary" [level=1] [ref=e25]
+          - paragraph [ref=e26]: Real-time overview of all active trading accounts.
+        - generic [ref=e27]:
+          - combobox [ref=e28] [cursor=pointer]:
+            - option "Current Month" [selected]
+          - button "Hide dollar amounts" [ref=e29] [cursor=pointer]:
+            - generic [ref=e30]: visibility
+            - text: Hide Amounts
+          - button "upload Import JSON" [ref=e31] [cursor=pointer]:
+            - generic [ref=e32]: upload
+            - text: Import JSON
+          - button "table_chart Import CSV" [ref=e33] [cursor=pointer]:
+            - generic [ref=e34]: table_chart
+            - text: Import CSV
+          - button "download Export JSON" [ref=e35] [cursor=pointer]:
+            - generic [ref=e36]: download
+            - text: Export JSON
+          - button "table_chart Export CSV" [ref=e37] [cursor=pointer]:
+            - generic [ref=e38]: table_chart
+            - text: Export CSV
+          - button "add New Account" [ref=e39] [cursor=pointer]:
+            - generic [ref=e40]: add
+            - text: New Account
+      - generic [ref=e41]:
+        - article [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]: Total Funded
+            - generic [ref=e45]: account_balance
+          - strong [ref=e46]: $10,000.00
+          - generic [ref=e47]: Allocated capital
+        - article [ref=e48]:
+          - generic [ref=e49]:
+            - generic [ref=e50]: Current Equity
+            - generic [ref=e51]: trending_up
+          - strong [ref=e52]: $10,500.00
+          - generic [ref=e53]: Manual equity balance
+        - article [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e56]: Total PnL
+            - generic [ref=e57]: monitoring
+          - strong [ref=e58]: +$500.00
+          - generic [ref=e59]: +5.00%
+        - article [ref=e60]:
+          - generic [ref=e61]:
+            - generic [ref=e62]: Weekly Target
+            - generic [ref=e63]: flag
+          - strong [ref=e64]: 1.25%
+          - generic [ref=e65]: "Current PnL: +5.00%"
+          - generic [ref=e68]: +3.75% over
+        - article [ref=e69]:
+          - generic [ref=e70]:
+            - generic [ref=e71]: Monthly Target
+            - generic [ref=e72]: task_alt
+          - strong [ref=e73]: 5.00%
+          - generic [ref=e74]: "Current PnL: +5.00%"
+          - generic [ref=e77]: +0.00% over
+        - article [ref=e78]:
+          - generic [ref=e79]:
+            - generic [ref=e80]: Top Performer
+            - generic [ref=e81]: emoji_events
+          - strong [ref=e82]: Test Account
+          - generic [ref=e83]: +5.00%
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - heading "Account Performance" [level=2] [ref=e86]
+          - generic "Search account performance" [ref=e87]:
+            - generic: search
+            - searchbox "Search account performance" [ref=e88]
+        - generic [ref=e89]:
+          - combobox [ref=e90] [cursor=pointer]:
+            - option "All Status" [selected]
+            - option "Active"
+            - option "Paused"
+            - option "Closed"
+          - combobox [ref=e91] [cursor=pointer]:
+            - option "All Targets" [selected]
+            - option "Reached"
+            - option "Not Reached"
+            - option "No Target"
+          - combobox [ref=e92] [cursor=pointer]:
+            - option "All Traders" [selected]
+            - option "Test Trader"
+          - combobox [ref=e93] [cursor=pointer]:
+            - option "Last Updated" [selected]
+            - option "Name"
+            - option "PnL High-Low"
+            - option "PnL Low-High"
+            - option "Equity High-Low"
+          - button "group Group by Trader" [ref=e94] [cursor=pointer]:
+            - generic [ref=e95]: group
+            - text: Group by Trader
+        - table [ref=e97]:
+          - rowgroup [ref=e98]:
+            - row "Account Trader Strategy Week Timeline Completed Funded Amount Current Equity Week Start Weekly Target % Weekly PnL % Weekly Status Monthly Target % Monthly PnL % Monthly Status Drawdown % Risk Status PnL ($) Account Status Last Updated" [ref=e99]:
+              - columnheader "Account" [ref=e100]
+              - columnheader "Trader" [ref=e101]
+              - columnheader "Strategy" [ref=e102]
+              - columnheader "Week Timeline" [ref=e103]
+              - columnheader "Completed" [ref=e104]
+              - columnheader "Funded Amount" [ref=e105]
+              - columnheader "Current Equity" [ref=e106]
+              - columnheader "Week Start" [ref=e107]
+              - columnheader "Weekly Target %" [ref=e108]
+              - columnheader "Weekly PnL %" [ref=e109]
+              - columnheader "Weekly Status" [ref=e110]
+              - columnheader "Monthly Target %" [ref=e111]
+              - columnheader "Monthly PnL %" [ref=e112]
+              - columnheader "Monthly Status" [ref=e113]
+              - columnheader "Drawdown %" [ref=e114]
+              - columnheader "Risk Status" [ref=e115]
+              - columnheader "PnL ($)" [ref=e116]
+              - columnheader "Account Status" [ref=e117]
+              - columnheader "Last Updated" [ref=e118]
+          - rowgroup [ref=e119]:
+            - row "Test Account New Target Met Test Trader Test Strategy Week 1 Week 2 Week 3 Week 4 0/4 $10,000.00 $10,500.00 $10,000.00 1.25% +3.75% over +5.00% Reached 5.00% +0.00% over +5.00% Reached 0.00% Safe +$500.00 Active 12m ago" [ref=e120]:
+              - cell "Test Account New Target Met" [ref=e121]:
+                - strong [ref=e122]: Test Account
+                - generic [ref=e123]:
+                  - generic [ref=e124]: New
+                  - generic [ref=e125]: Target Met
+              - cell "Test Trader" [ref=e126]
+              - cell "Test Strategy" [ref=e127]:
+                - generic [ref=e128]: Test Strategy
+              - cell "Week 1 Week 2 Week 3 Week 4" [ref=e129]:
+                - generic [ref=e130]:
+                  - generic "Week 1" [ref=e131]
+                  - generic "Week 2" [ref=e132]
+                  - generic "Week 3" [ref=e133]
+                  - generic "Week 4" [ref=e134]
+              - cell "0/4" [ref=e135]:
+                - generic [ref=e136]: 0/4
+              - cell "$10,000.00" [ref=e137]
+              - cell "$10,500.00" [ref=e138]
+              - cell "$10,000.00" [ref=e139]
+              - cell "1.25% +3.75% over" [ref=e140]:
+                - generic [ref=e141]:
+                  - text: 1.25%
+                  - generic [ref=e142]: +3.75% over
+              - cell "+5.00%" [ref=e143]:
+                - generic [ref=e144]: +5.00%
+              - cell "Reached" [ref=e145]:
+                - generic [ref=e146]: Reached
+              - cell "5.00% +0.00% over" [ref=e147]:
+                - generic [ref=e148]:
+                  - text: 5.00%
+                  - generic [ref=e149]: +0.00% over
+              - cell "+5.00%" [ref=e150]:
+                - generic [ref=e151]: +5.00%
+              - cell "Reached" [ref=e152]:
+                - generic [ref=e153]: Reached
+              - cell "0.00%" [ref=e154]
+              - cell "Safe" [ref=e155]:
+                - generic [ref=e156]: Safe
+              - cell "+$500.00" [ref=e157]:
+                - generic [ref=e158]: +$500.00
+              - cell "Active" [ref=e159]:
+                - generic [ref=e160]: Active
+              - cell "12m ago" [ref=e161]
+        - generic [ref=e162]:
+          - generic [ref=e163]: Showing 1 of 1 accounts
+          - generic [ref=e164]:
+            - button [disabled] [ref=e165]:
+              - generic [ref=e166]: chevron_left
+            - generic [ref=e167]: Page 1 of 1
+            - button [disabled] [ref=e168]:
+              - generic [ref=e169]: chevron_right

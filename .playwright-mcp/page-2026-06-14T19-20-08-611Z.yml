@@ -1,0 +1,191 @@
+- generic [ref=e3]:
+  - navigation "Primary navigation" [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e10]:
+        - button "Dashboard" [ref=e11] [cursor=pointer]
+        - button "Admin" [ref=e12] [cursor=pointer]
+      - generic "Account tools" [ref=e13]:
+        - button "Switch to light mode" [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: light_mode
+        - generic "test@example.com" [ref=e16]:
+          - generic [ref=e17]: Test User
+          - generic [ref=e18]: admin
+        - button "Logout" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: logout
+  - main [ref=e21]:
+    - region "Account Administration" [ref=e168]:
+      - generic [ref=e169]:
+        - heading "Account Administration" [level=1] [ref=e170]
+        - paragraph [ref=e171]: Create and manage funded trading accounts, adjust equity balances, and monitor strategy allocations.
+      - region "add_circle Create New Account" [ref=e172]:
+        - generic [ref=e173]:
+          - heading "add_circle Create New Account" [level=2] [ref=e174]:
+            - generic [ref=e175]: add_circle
+            - text: Create New Account
+          - generic [ref=e176]:
+            - generic [ref=e177]:
+              - generic [ref=e178]:
+                - text: Account Name
+                - strong [ref=e179]: "*"
+              - textbox "Account Name *" [ref=e180]:
+                - /placeholder: e.g. Alpha Quant Fund A
+            - generic [ref=e181]:
+              - generic [ref=e182]: Trader / Owner
+              - textbox "Trader / Owner" [ref=e183]:
+                - /placeholder: Select or type...
+            - generic [ref=e184]:
+              - generic [ref=e185]: Strategy
+              - textbox "Strategy" [ref=e186]:
+                - /placeholder: Momentum / Trend
+            - generic [ref=e187]:
+              - generic [ref=e188]:
+                - generic [ref=e189]:
+                  - text: Funded Amount (USD)
+                  - strong [ref=e190]: "*"
+                - generic [ref=e191]:
+                  - generic [ref=e192]: $
+                  - spinbutton "Funded Amount (USD) * $" [ref=e193]: "10000"
+              - generic [ref=e194]:
+                - generic [ref=e195]: Current Equity (USD)
+                - generic [ref=e196]:
+                  - generic [ref=e197]: $
+                  - spinbutton "Current Equity (USD) $" [ref=e198]: "10000"
+            - generic [ref=e199]:
+              - generic [ref=e200]:
+                - generic [ref=e201]: Weekly Target (%)
+                - generic [ref=e202]:
+                  - spinbutton "Weekly Target (%) %" [ref=e203]
+                  - generic [ref=e204]: "%"
+              - generic [ref=e205]:
+                - generic [ref=e206]: Monthly Target (%)
+                - generic [ref=e207]:
+                  - spinbutton "Monthly Target (%) %" [ref=e208]
+                  - generic [ref=e209]: "%"
+            - generic [ref=e210]:
+              - generic [ref=e211]:
+                - generic [ref=e212]: Max Weekly Loss (%)
+                - generic [ref=e213]:
+                  - spinbutton "Max Weekly Loss (%) %" [ref=e214]
+                  - generic [ref=e215]: "%"
+              - generic [ref=e216]:
+                - generic [ref=e217]: Max Monthly Drawdown (%)
+                - generic [ref=e218]:
+                  - spinbutton "Max Monthly Drawdown (%) %" [ref=e219]
+                  - generic [ref=e220]: "%"
+            - generic [ref=e221]:
+              - generic [ref=e222]: Status
+              - generic [ref=e223]:
+                - generic [ref=e224] [cursor=pointer]:
+                  - radio "Active" [checked] [ref=e225]
+                  - generic [ref=e226]: Active
+                - generic [ref=e227] [cursor=pointer]:
+                  - radio "Paused" [ref=e228]
+                  - generic [ref=e229]: Paused
+                - generic [ref=e230] [cursor=pointer]:
+                  - radio "Closed" [ref=e231]
+                  - generic [ref=e232]: Closed
+            - generic [ref=e233]:
+              - generic [ref=e234]: Notes
+              - textbox "Notes" [ref=e235]:
+                - /placeholder: Internal notes...
+            - generic [ref=e236]:
+              - generic [ref=e237]: Current Week Note
+              - textbox "Current Week Note" [ref=e238]:
+                - /placeholder: What happened this week?
+            - generic [ref=e239]:
+              - button "Create Account" [ref=e240] [cursor=pointer]
+              - button "Cancel" [ref=e241] [cursor=pointer]
+      - region "list Managed Accounts" [ref=e242]:
+        - generic [ref=e243]:
+          - generic [ref=e244]:
+            - heading "list Managed Accounts" [level=2] [ref=e245]:
+              - generic [ref=e246]: list
+              - text: Managed Accounts
+            - generic "Search accounts" [ref=e247]:
+              - generic: search
+              - searchbox "Search accounts" [ref=e248]
+          - generic [ref=e249]:
+            - combobox [ref=e250] [cursor=pointer]:
+              - option "All Status" [selected]
+              - option "Active"
+              - option "Paused"
+              - option "Closed"
+            - combobox [ref=e251] [cursor=pointer]:
+              - option "All Targets" [selected]
+              - option "Reached"
+              - option "Not Reached"
+              - option "No Target"
+            - combobox [ref=e252] [cursor=pointer]:
+              - option "All Traders" [selected]
+              - option "Test Trader"
+            - combobox [ref=e253] [cursor=pointer]:
+              - option "Last Updated" [selected]
+              - option "Name A-Z"
+              - option "PnL High-Low"
+              - option "PnL Low-High"
+              - option "Equity High-Low"
+            - button "group Group by Trader" [ref=e254] [cursor=pointer]:
+              - generic [ref=e255]: group
+              - text: Group by Trader
+          - table [ref=e257]:
+            - rowgroup [ref=e258]:
+              - row "Account Trader Strategy Week Funded Equity Week Start Weekly Target Monthly Target Drawdown Risk Status Actions" [ref=e259]:
+                - columnheader "Account" [ref=e260]
+                - columnheader "Trader" [ref=e261]
+                - columnheader "Strategy" [ref=e262]
+                - columnheader "Week" [ref=e263]
+                - columnheader "Funded" [ref=e264]
+                - columnheader "Equity" [ref=e265]
+                - columnheader "Week Start" [ref=e266]
+                - columnheader "Weekly Target" [ref=e267]
+                - columnheader "Monthly Target" [ref=e268]
+                - columnheader "Drawdown" [ref=e269]
+                - columnheader "Risk" [ref=e270]
+                - columnheader "Status" [ref=e271]
+                - columnheader "Actions" [ref=e272]
+            - rowgroup [ref=e273]:
+              - row "Test Account New Target Met Test Trader Test Strategy Week 1 Week 2 Week 3 Week 4 $10,000.00 $10,500.00 $10,000.00 1.25% +3.75% over 5.00% +0.00% over 0.00% Safe active Edit Test Account Finish Week 1 for Test Account Remove Test Account" [ref=e274]:
+                - cell "Test Account New Target Met" [ref=e275]:
+                  - generic [ref=e276]:
+                    - strong [ref=e277]: Test Account
+                    - generic [ref=e278]:
+                      - generic [ref=e279]: New
+                      - generic [ref=e280]: Target Met
+                - cell "Test Trader" [ref=e281]
+                - cell "Test Strategy" [ref=e282]:
+                  - generic [ref=e283]: Test Strategy
+                - cell "Week 1 Week 2 Week 3 Week 4" [ref=e284]:
+                  - generic [ref=e285]:
+                    - generic "Week 1" [ref=e286]
+                    - generic "Week 2" [ref=e287]
+                    - generic "Week 3" [ref=e288]
+                    - generic "Week 4" [ref=e289]
+                - cell "$10,000.00" [ref=e290]
+                - cell "$10,500.00" [ref=e291]
+                - cell "$10,000.00" [ref=e292]
+                - cell "1.25% +3.75% over" [ref=e293]:
+                  - text: 1.25%
+                  - generic [ref=e294]: +3.75% over
+                - cell "5.00% +0.00% over" [ref=e295]:
+                  - text: 5.00%
+                  - generic [ref=e296]: +0.00% over
+                - cell "0.00%" [ref=e297]
+                - cell "Safe" [ref=e298]:
+                  - generic [ref=e299]: Safe
+                - cell "active" [ref=e300]:
+                  - generic [ref=e301]: active
+                - cell "Edit Test Account Finish Week 1 for Test Account Remove Test Account" [ref=e303]:
+                  - generic [ref=e304]:
+                    - button "Edit Test Account" [ref=e305] [cursor=pointer]:
+                      - generic [ref=e306]: edit
+                    - button "Finish Week 1 for Test Account" [ref=e307] [cursor=pointer]:
+                      - generic [ref=e308]: event_available
+                    - button "Remove Test Account" [ref=e309] [cursor=pointer]:
+                      - generic [ref=e310]: delete
+          - generic [ref=e311]:
+            - generic [ref=e312]: Showing 1 of 1 accounts
+            - generic [ref=e313]:
+              - button [disabled] [ref=e314]:
+                - generic [ref=e315]: chevron_left
+              - button [disabled] [ref=e316]:
+                - generic [ref=e317]: chevron_right
